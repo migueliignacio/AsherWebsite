@@ -4,7 +4,7 @@ import { clientProjects as projects } from "@/data/client-projects";
 
 export const metadata: Metadata = {
   title: "Proyectos — ASHER",
-  description: "Lo que hemos hecho con Batidoos, Barak Maniquíes, Grupo Vélez y Social Padel Club.",
+  description: "Lo que hemos hecho con Barak Maniquíes, Grupo Vélez y Social Padel Club.",
 };
 
 export default function ProyectosPage() {
@@ -14,7 +14,7 @@ export default function ProyectosPage() {
         eyebrow="PORTAFOLIO"
         titleFirst="MARCAS EN"
         titleRest="MOVIMIENTO"
-        description="Cuatro negocios, cuatro formas de trabajar juntos: desde lo legal hasta la marca y la web."
+        description="Tres negocios, tres formas de trabajar juntos: desde lo legal hasta la marca y la web."
         items={projects.map((project) => ({
           id: project.id,
           title: project.name,

@@ -21,21 +21,6 @@ export interface ClientProject {
 
 export const clientProjects: ClientProject[] = [
   {
-    id: "batidoos",
-    name: "Batidoos",
-    areas: "Legal",
-    logo: "/marcas/Batidos.webp",
-    services: ["Legal"],
-    summary:
-      "Acompañamos a Batidoos con la parte legal de su negocio: respaldo para que su marca y su operación crezcan con tranquilidad.",
-    href: "/servicios/legal",
-    // Sampled from the real logo: hot pink circle, lime-green lettering, white outline.
-    colors: ["#e90962", "#b3cc0d", "#ffffff"],
-    background: "linear-gradient(150deg, #ff4fa3 0%, #e90962 55%, #7a0538 100%)",
-    tone: "dark",
-    accent: "#e90962",
-  },
-  {
     id: "barak-maniquies",
     name: "Barak Maniquíes",
     areas: "Branding · Marketing",

@@ -7,11 +7,6 @@ const marcas = [
     gradient: { from: "#3d4d8f", via: "#0b1956", to: "#060e2e" },
   },
   {
-    src: "/marcas/Batidos.webp",
-    alt: "Batidoos",
-    gradient: { from: "#8a2a2a", via: "#520000", to: "#2e0000" },
-  },
-  {
     src: "/marcas/velezguev.webp",
     alt: "Vélez Guevara Abogados",
     gradient: { from: "#e3ebf8", via: "#c3d3ef", to: "#9db8e3" },
