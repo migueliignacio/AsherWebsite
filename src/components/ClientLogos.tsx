@@ -12,9 +12,9 @@ const marcas = [
     gradient: { from: "#e3ebf8", via: "#c3d3ef", to: "#9db8e3" },
   },
   {
-    src: "/marcas/barak.webp",
+    src: "/marcas/barak-isotipo.webp",
     alt: "Barak Maniquíes",
-    gradient: { from: "#c3d3ef", via: "#8fb0e3", to: "#5f83c4" },
+    gradient: { from: "#e7d9cd", via: "#ba9362", to: "#411930" },
   },
 ];
 

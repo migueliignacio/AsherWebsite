@@ -5,11 +5,15 @@ export interface ClientProject {
   /** Short line with the areas ASHER worked on. */
   areas: string;
   logo: string;
+  /** Compact mark for the small overview card, when the full logo would be too small to read. */
+  mark?: string;
   /** Services delivered. */
   services: string[];
   summary: string;
   /** Where "see the service" points. */
   href: string;
+  /** Button text, when the link isn't a service page. */
+  linkLabel?: string;
   /** Brand colours, used as the palette dots. */
   colors: string[];
   /** Sticky-card background on the parallax block. */
@@ -23,17 +27,19 @@ export const clientProjects: ClientProject[] = [
   {
     id: "barak-maniquies",
     name: "Barak Maniquíes",
-    areas: "Branding · Marketing",
-    logo: "/marcas/barak.webp",
-    services: ["Branding", "Marketing", "Manejo de ads"],
+    areas: "Branding · Marketing · Digital Web",
+    logo: "/marcas/barak-logo.webp",
+    mark: "/marcas/barak-isotipo.webp",
+    services: ["Rebranding", "Marketing", "Manejo de ads", "Digital Web"],
     summary:
-      "Construimos la identidad de Barak Maniquíes y llevamos su marketing, con manejo de anuncios pagados para que más gente los conozca.",
-    href: "/servicios/marketing",
-    // Sampled from the real logo: cream backdrop, gold ring, black type.
-    colors: ["#c9a227", "#1a1a1a", "#f8f0e0"],
-    background: "linear-gradient(150deg, #fdf8ee 0%, #f0dfb0 60%, #c9a227 100%)",
-    tone: "light",
-    accent: "#8a6d1f",
+      "Renovamos la marca de Barak Maniquíes con un rebranding completo: logo, colores y manual. Ese trabajo de branding y marketing la llevó a trabajar con expertos en moda, y ahora también tiene su nueva página web con catálogo y pedidos en línea.",
+    href: "https://www.barakmaniquies.com/",
+    linkLabel: "Ver su página",
+    // From BARAK's brand book v0.4: Aubergine, Limestone, Champagne, Espresso.
+    colors: ["#411930", "#e7d9cd", "#ba9362", "#2e1b1c"],
+    background: "#411930",
+    tone: "dark",
+    accent: "#411930",
   },
   {
     id: "grupo-velez",

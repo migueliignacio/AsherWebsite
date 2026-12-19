@@ -14,7 +14,11 @@ export interface CinematicItem {
   kicker: string;
   description: string;
   image: string;
+  /** Replaces `image` on the small overview card. */
+  mark?: string;
   href: string;
+  /** Replaces the section's default button text. */
+  linkLabel?: string;
   /** Brand colours, shown as dots. */
   colors: string[];
   /** What was delivered, shown as chips. */
@@ -48,7 +52,7 @@ function OverviewCard({ item, detailLabel }: { item: CinematicItem; detailLabel:
     <div className="group relative block h-full w-full overflow-hidden rounded-3xl border border-[var(--color-line)] transition-colors duration-700 hover:border-[var(--color-ink)]/50">
       <div className="relative aspect-[3/4] w-full overflow-hidden" style={{ background: item.background }}>
         <Image
-          src={item.image}
+          src={item.mark ?? item.image}
           alt={item.title}
           fill
           className="object-contain p-8 transition-transform duration-700 ease-out group-hover:scale-105"
@@ -64,7 +68,7 @@ function OverviewCard({ item, detailLabel }: { item: CinematicItem; detailLabel:
               onDark ? "bg-white/90 text-[var(--color-navy)] hover:bg-white" : "bg-[var(--color-navy)] text-white hover:bg-[var(--color-navy-deep)]"
             )}
           >
-            {detailLabel}
+            {item.linkLabel ?? detailLabel}
           </Link>
         </div>
       </div>
@@ -206,7 +210,7 @@ function ItemHero({
                   data-cursor="expand"
                   className="flex h-14 w-full items-center justify-center gap-3 rounded-full bg-[var(--color-navy)] text-xs font-medium uppercase text-[var(--color-bg)] transition-colors duration-300 hover:bg-[var(--color-navy-deep)]"
                 >
-                  <span className="tracking-widest">{actionLabel}</span>
+                  <span className="tracking-widest">{item.linkLabel ?? actionLabel}</span>
                   <ArrowUpRight width={16} />
                 </Link>
               </div>
